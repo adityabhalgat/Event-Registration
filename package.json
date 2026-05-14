@@ -1,0 +1,11 @@
+{
+  "name": "event-registration",
+  "version": "1.0.0",
+  "description": "Online Event Registration System built with MERN stack",
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  }
+}
